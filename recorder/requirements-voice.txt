@@ -1,0 +1,6 @@
+sounddevice>=0.5,<1
+faster-whisper>=1.2,<2
+av>=12,<20
+onnxruntime>=1.19,<2
+tokenizers>=0.21,<1
+opencc-python-reimplemented==0.1.7
